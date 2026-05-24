@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "database": "ai-studio-timeforge-7bcd4f33-abc4-48ef-a1f6-c8a2a51bfd59",
+    "rules": "firestore.rules"
+  }
+}

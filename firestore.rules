@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Users profile
+    match /users/{userId} {
+      allow read, write: if true;
+    }
+
+    // Skills
+    match /skills/{skillId} {
+      allow read, write: if true;
+    }
+
+    // Transactions
+    match /transactions/{transactionId} {
+      allow read, write: if true;
+    }
+
+    // Notifications
+    match /notifications/{notificationId} {
+      allow read, write: if true;
+    }
+
+    // Chats and Messages
+    match /chats/{chatId} {
+      allow read, write: if true;
+      
+      match /messages/{messageId} {
+        allow read, write: if true;
+      }
+    }
+  }
+}
